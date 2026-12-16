@@ -1,82 +1,67 @@
-<a href="https://github.com/ThuaanNguyeen111"><img src="assets/banner.svg" width="100%" alt="Nguyễn Phương Mỹ Thuận, Full-Stack Developer, backend-focused. Open to Internship / Fresher roles." /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" width="100%" alt="Nguyễn Phương Mỹ Thuận. Software engineering student at FPT University, Ho Chi Minh City. Full-stack developer focused on backend systems. Open to internship and fresher roles." />
+</picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/thuan-nguyen-phuong-my-811b9b350/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:thuannguyenphuongmy.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Internship%20%C2%B7%20Fresher-46d3a0?style=for-the-badge&labelColor=14123a" alt="Open to Internship / Fresher" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/thuan-nguyen-phuong-my-811b9b350/) · [Email](mailto:thuannguyenphuongmy.work@gmail.com) · [OptiPack AI (live)](https://optipack.io.vn)
 
-## 👋 About me
+I'm a final-year Software Engineering student at FPT University HCMC. Most of my work is on the backend: NestJS and Node.js services, MongoDB data models, and integrations with marketplaces, carriers and AI providers. I also build the React and Next.js screens that sit on top of them. I'm currently leading a team of five on our capstone, **OptiPack AI**, which runs in production at [optipack.io.vn](https://optipack.io.vn).
 
-- 🎓 Software Engineering student at **FPT University HCMC**.
-- 🧩 Full-stack developer with a **backend focus**: NestJS / Node.js APIs, React / Next.js on the front.
-- 🚀 Leading a team of 5 on **OptiPack AI**, our capstone, now live at [optipack.io.vn](https://optipack.io.vn).
-- 🤖 Using AI agents and LLMs (Claude, Gemini, ChatGPT) in day-to-day development.
-- 🎯 Looking for an **Internship / Fresher** role as a Full-Stack or Backend Developer.
+<sub>🇻🇳 Sinh viên năm cuối Kỹ thuật phần mềm, Đại học FPT TP.HCM. Lập trình viên full-stack thiên về backend, trưởng nhóm đồ án OptiPack AI. Đang tìm vị trí thực tập / fresher.</sub>
 
-<details>
-<summary><b>🇻🇳 Giới thiệu bằng tiếng Việt</b></summary>
-<br/>
+## Projects
 
-- Sinh viên Kỹ thuật phần mềm, **Trường Đại học FPT TP. Hồ Chí Minh**.
-- Lập trình viên Full-Stack, **thiên về Backend**: API bằng NestJS / Node.js, giao diện React / Next.js.
-- Trưởng nhóm 5 người làm **OptiPack AI** (đồ án tốt nghiệp), đã chạy thật tại [optipack.io.vn](https://optipack.io.vn).
-- Dùng AI Agent và LLM (Claude, Gemini, ChatGPT) trong công việc phát triển hằng ngày.
-- Đang tìm vị trí **Thực tập / Fresher** Full-Stack hoặc Backend.
+### OptiPack AI · capstone, team lead and backend
+Order fulfillment and packing optimization for online sellers. Orders from Lazada, Tiki and two web shops are merged by recipient, picked from a location-based warehouse, packed using a 3D bin-packing plan (BRKGA, with CP-SAT for small orders), and shipped through GHN or Ahamove, with returns and exchanges handled end to end.
 
-</details>
+- 29 backend modules, 2,000+ automated tests, CI on every pull request
+- Deployed on Kubernetes; merges to `main` build and ship automatically
+- NestJS · TypeScript · MongoDB · Redis · React · Next.js · React Native · Python (OR-Tools) · Docker
 
-## 📦 Projects · Dự án
+[Live app](https://optipack.io.vn) · [AURELLE shop](https://shop.optipack.io.vn) · [Chợ Phiên shop](https://store.optipack.io.vn) · [Source](https://github.com/ThuaanNguyeen111/OptiPackAI)
 
-<a href="https://optipack.io.vn"><img src="assets/project-optipack.svg" width="100%" alt="OptiPack AI, capstone project. Team lead and backend developer. 29 backend modules, over 2,000 automated tests, 4 sales channels. Live at optipack.io.vn" /></a>
+### EDUMEE · frontend developer
+Career guidance platform for Vietnamese students.<br/>
+Next.js · React · NestJS · MongoDB · [edumee.me](https://edumee.me)
 
-<p align="center">
-  🌐 Live: <a href="https://optipack.io.vn">Admin app</a> · <a href="https://shop.optipack.io.vn">AURELLE web shop</a> · <a href="https://store.optipack.io.vn">Chợ Phiên web shop</a> &nbsp;|&nbsp; 💻 <a href="https://github.com/ThuaanNguyeen111/OptiPackAI">Source code</a>
-</p>
-
-<p>
-  <a href="https://edumee.me"><img src="assets/project-edumee.svg" width="49%" alt="EDUMEE, career guidance platform for Vietnamese students. Frontend developer. Live at edumee.me" /></a>
-  <a href="https://github.com/ThuaanNguyeen111/DonateBlood"><img src="assets/project-donateblood.svg" width="49%" alt="DonateBlood, blood donation platform. Full-stack developer." /></a>
-</p>
+### DonateBlood · full-stack developer
+Blood donation platform: donation scheduling, urgent requests and donor search by distance.<br/>
+React · TypeScript · Express · MongoDB · [Source](https://github.com/ThuaanNguyeen111/DonateBlood)
 
 <details>
-<summary><b>More projects · Dự án khác</b></summary>
-<br/>
+<summary>Smaller projects</summary>
 
 | Project | What it is | Tech |
 |---|---|---|
 | [twitterProject](https://github.com/ThuaanNguyeen111/twitterProject) | Twitter-style social network with Google sign-in | Node.js, TypeScript |
 | [BabyProduction](https://github.com/ThuaanNguyeen111/BabyProduction) | Store management system for a baby products shop | Node.js, TypeScript |
-| [VNR202-T](https://github.com/ThuaanNguyeen111/VNR202-T) | Multiplayer word-chain game with sound and a post-game leaderboard | React, Vite |
+| [VNR202-T](https://github.com/ThuaanNguyeen111/VNR202-T) | Multiplayer word-chain game with a post-game leaderboard | React, Vite |
 
 </details>
 
-## 🛠️ Tech stack · Kỹ năng
+## Stack
 
-<p align="center">
-  <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,java,cpp,html,css" alt="TypeScript, JavaScript, Java, C++, HTML, CSS" /><br/><br/>
-  <b>Backend</b><br/>
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express" alt="NestJS, Node.js, Express" /><br/><br/>
-  <b>Frontend &amp; mobile</b><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,vue,flutter" alt="React, Next.js, Vite, Vue, Flutter" /><br/><br/>
-  <b>Databases</b><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,redis,mysql,postgres" alt="MongoDB, Redis, MySQL, PostgreSQL" /><br/><br/>
-  <b>Testing, DevOps &amp; tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=jest,docker,git,github,aws" alt="Jest, Docker, Git, GitHub, AWS" /><br/><br/>
-  <b>AI</b><br/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-</p>
+| | |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Java, C++, HTML, CSS |
+| **Backend** | NestJS, Node.js, Express |
+| **Frontend & mobile** | React, Next.js, Vite, Vue, Flutter |
+| **Data** | MongoDB, Redis, MySQL, PostgreSQL |
+| **Testing & ops** | Jest, Docker, Git, GitHub, AWS |
+| **AI in my workflow** | Claude, Gemini, ChatGPT |
 
-## 📈 GitHub activity · Hoạt động
+## Activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats-alpha-six-92.vercel.app/api?username=ThuaanNguyeen111&show_icons=true&count_private=true&hide_border=true&bg_color=0b0f2a&title_color=c9b8ff&icon_color=a37bff&text_color=c3c8ee" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=ThuaanNguyeen111&hide_border=true&background=0b0f2a&ring=a37bff&fire=ff7aa8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=8fb8ff&sideLabels=c3c8ee&dates=8a92cf&stroke=2c2f66" alt="GitHub streak" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ThuaanNguyeen111&hide_border=true&background=0D1117&ring=4493F8&fire=4493F8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=E6EDF3&sideLabels=9198A1&dates=9198A1&stroke=3D444D" />
+  <img src="https://streak-stats.demolab.com/?user=ThuaanNguyeen111&hide_border=true&background=FFFFFF&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=1F2328&sideLabels=59636E&dates=59636E&stroke=D1D9E0" width="49%" alt="GitHub streak" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-alpha-six-92.vercel.app/api?username=ThuaanNguyeen111&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&icon_color=9198A1&text_color=9198A1&ring_color=4493F8" />
+  <img src="https://github-readme-stats-alpha-six-92.vercel.app/api?username=ThuaanNguyeen111&show_icons=true&count_private=true&hide_border=true&bg_color=FFFFFF&title_color=1F2328&icon_color=59636E&text_color=59636E&ring_color=0969DA" width="49%" alt="GitHub stats" />
+</picture>
 
-<img width="100%" src="https://raw.githubusercontent.com/ThuaanNguyeen111/ThuaanNguyeen111/output/github-contribution-grid-snake.svg" alt="Snake eating the GitHub contribution graph" />
-
-<a href="mailto:thuannguyenphuongmy.work@gmail.com"><img src="assets/footer.svg" width="100%" alt="Thanks for visiting. Cảm ơn bạn đã ghé thăm." /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThuaanNguyeen111/ThuaanNguyeen111/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ThuaanNguyeen111/ThuaanNguyeen111/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph with an animated snake" />
+</picture>

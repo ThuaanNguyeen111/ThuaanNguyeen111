@@ -81,9 +81,6 @@
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ThuaanNguyeen111&bg_color=0b0f2a&color=c3c8ee&line=a37bff&point=46d3c4&area=true&area_color=5b4bff&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days" alt="Contribution graph" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThuaanNguyeen111/ThuaanNguyeen111/output/github-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/ThuaanNguyeen111/ThuaanNguyeen111/output/github-snake.svg" alt="Snake eating the GitHub contribution graph" />
-</picture>
+<img width="100%" src="https://raw.githubusercontent.com/ThuaanNguyeen111/ThuaanNguyeen111/output/github-contribution-grid-snake.svg" alt="Snake eating the GitHub contribution graph" />
 
 <a href="mailto:thuannguyenphuongmy.work@gmail.com"><img src="assets/footer.svg" width="100%" alt="Thanks for visiting. Cảm ơn bạn đã ghé thăm." /></a>

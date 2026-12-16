@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <img src="assets/header-light.svg" width="100%" alt="Nguyễn Phương Mỹ Thuận. Software engineering student at FPT University, Ho Chi Minh City. Full-stack developer focused on backend systems. Open to internship and fresher roles." />
-</picture>
+<img src="assets/banner.svg" width="100%" alt="Nguyễn Phương Mỹ Thuận. Software engineering student at FPT University HCMC. Team lead of OptiPack AI. Full-stack developer, backend-focused. Open to internship and fresher roles." />
 
 [LinkedIn](https://www.linkedin.com/in/thuan-nguyen-phuong-my-811b9b350/) · [Email](mailto:thuannguyenphuongmy.work@gmail.com) · [OptiPack AI (live)](https://optipack.io.vn)
 

@@ -8,27 +8,14 @@ I'm a final-year Software Engineering student at FPT University HCMC. Most of my
 
 ## Projects
 
-### OptiPack AI · capstone, team lead and backend
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/optipack-pipeline-dark.svg" />
-  <img src="assets/optipack-pipeline-light.svg" width="100%" alt="OptiPack AI pipeline: sync orders from Lazada, Tiki and two web shops; merge by recipient; pick from location-based bins; pack with a 3D plan (BRKGA + CP-SAT); ship with GHN or Ahamove." />
-</picture>
+<a href="https://optipack.io.vn"><img src="assets/optipack.svg" width="100%" alt="OptiPack AI, capstone project. Team lead and backend. Sync orders from Lazada, Tiki and two web shops, merge by recipient, pick, pack with a 3D plan (BRKGA + CP-SAT), ship with GHN or Ahamove. 29 backend modules, over 2,000 automated tests, 4 sales channels, Kubernetes CI/CD." /></a>
 
-Order fulfillment and packing optimization for online sellers. Orders from Lazada, Tiki and two web shops are merged by recipient, picked from a location-based warehouse, packed using a 3D bin-packing plan (BRKGA, with CP-SAT for small orders), and shipped through GHN or Ahamove, with returns and exchanges handled end to end.
+<p align="center"><a href="https://optipack.io.vn">Live app</a> · <a href="https://shop.optipack.io.vn">AURELLE shop</a> · <a href="https://store.optipack.io.vn">Chợ Phiên shop</a> · <a href="https://github.com/ThuaanNguyeen111/OptiPackAI">Source</a></p>
 
-- 29 backend modules, 2,000+ automated tests, CI on every pull request
-- Deployed on Kubernetes; merges to `main` build and ship automatically
-- NestJS · TypeScript · MongoDB · Redis · React · Next.js · React Native · Python (OR-Tools) · Docker
-
-[Live app](https://optipack.io.vn) · [AURELLE shop](https://shop.optipack.io.vn) · [Chợ Phiên shop](https://store.optipack.io.vn) · [Source](https://github.com/ThuaanNguyeen111/OptiPackAI)
-
-### EDUMEE · frontend developer
-Career guidance platform for Vietnamese students.<br/>
-Next.js · React · NestJS · MongoDB · [edumee.me](https://edumee.me)
-
-### DonateBlood · full-stack developer
-Blood donation platform: donation scheduling, urgent requests and donor search by distance.<br/>
-React · TypeScript · Express · MongoDB · [Source](https://github.com/ThuaanNguyeen111/DonateBlood)
+<p>
+  <a href="https://edumee.me"><img src="assets/project-edumee.svg" width="49%" alt="EDUMEE, career guidance platform for Vietnamese students. Frontend developer. Live at edumee.me" /></a>
+  <a href="https://github.com/ThuaanNguyeen111/DonateBlood"><img src="assets/project-donateblood.svg" width="49%" alt="DonateBlood, blood donation platform. Full-stack developer." /></a>
+</p>
 
 <details>
 <summary>Smaller projects</summary>
@@ -43,25 +30,14 @@ React · TypeScript · Express · MongoDB · [Source](https://github.com/ThuaanN
 
 ## Stack
 
-| | |
-|---|---|
-| **Languages** | TypeScript, JavaScript, Java, C++, HTML, CSS |
-| **Backend** | NestJS, Node.js, Express |
-| **Frontend & mobile** | React, Next.js, Vite, Vue, Flutter |
-| **Data** | MongoDB, Redis, MySQL, PostgreSQL |
-| **Testing & ops** | Jest, Docker, Git, GitHub, AWS |
-| **AI in my workflow** | Claude, Gemini, ChatGPT |
+<img src="assets/stack.svg" width="100%" alt="Stack. Languages: TypeScript, JavaScript, Java, C++, HTML, CSS. Backend: NestJS, Node.js, Express. Frontend and mobile: React, Next.js, Vite, Vue, Flutter. Databases: MongoDB, Redis, MySQL, PostgreSQL. Testing, DevOps and tools: Jest, Docker, Git, GitHub, AWS. AI: Claude, Gemini, ChatGPT." />
 
 ## Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ThuaanNguyeen111&hide_border=true&background=0D1117&ring=4493F8&fire=4493F8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=E6EDF3&sideLabels=9198A1&dates=9198A1&stroke=3D444D" />
-  <img src="https://streak-stats.demolab.com/?user=ThuaanNguyeen111&hide_border=true&background=FFFFFF&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=1F2328&sideLabels=59636E&dates=59636E&stroke=D1D9E0" width="49%" alt="GitHub streak" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-alpha-six-92.vercel.app/api?username=ThuaanNguyeen111&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&icon_color=9198A1&text_color=9198A1&ring_color=4493F8" />
-  <img src="https://github-readme-stats-alpha-six-92.vercel.app/api?username=ThuaanNguyeen111&show_icons=true&count_private=true&hide_border=true&bg_color=FFFFFF&title_color=1F2328&icon_color=59636E&text_color=59636E&ring_color=0969DA" width="49%" alt="GitHub stats" />
-</picture>
+<p>
+  <img width="49%" src="https://streak-stats.demolab.com/?user=ThuaanNguyeen111&hide_border=true&border_radius=20&background=0F1230&ring=A78BFA&fire=FF7EB0&currStreakNum=EEF0FF&sideNums=EEF0FF&currStreakLabel=C4B5FD&sideLabels=A9B0E0&dates=7078B4&stroke=3A3F7E" alt="GitHub streak" />
+  <img width="49%" src="https://github-readme-stats-alpha-six-92.vercel.app/api?username=ThuaanNguyeen111&show_icons=true&count_private=true&hide_border=true&border_radius=20&bg_color=0F1230&title_color=EEF0FF&icon_color=A78BFA&text_color=A9B0E0&ring_color=A78BFA" alt="GitHub stats" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThuaanNguyeen111/ThuaanNguyeen111/output/github-contribution-grid-snake-dark.svg" />

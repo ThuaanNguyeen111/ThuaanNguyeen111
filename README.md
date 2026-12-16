@@ -12,6 +12,11 @@ I'm a final-year Software Engineering student at FPT University HCMC. Most of my
 ## Projects
 
 ### OptiPack AI · capstone, team lead and backend
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/optipack-pipeline-dark.svg" />
+  <img src="assets/optipack-pipeline-light.svg" width="100%" alt="OptiPack AI pipeline: sync orders from Lazada, Tiki and two web shops; merge by recipient; pick from location-based bins; pack with a 3D plan (BRKGA + CP-SAT); ship with GHN or Ahamove." />
+</picture>
+
 Order fulfillment and packing optimization for online sellers. Orders from Lazada, Tiki and two web shops are merged by recipient, picked from a location-based warehouse, packed using a 3D bin-packing plan (BRKGA, with CP-SAT for small orders), and shipped through GHN or Ahamove, with returns and exchanges handled end to end.
 
 - 29 backend modules, 2,000+ automated tests, CI on every pull request
